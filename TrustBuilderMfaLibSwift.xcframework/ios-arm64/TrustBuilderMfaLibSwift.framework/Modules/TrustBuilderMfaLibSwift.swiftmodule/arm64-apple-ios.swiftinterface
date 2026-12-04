@@ -2,35 +2,15 @@
 // swift-compiler-version: Apple Swift version 6.3.2 effective-5.10 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
 // swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name TrustBuilderMfaLibSwift
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.2
-import Alamofire
 import CommonCrypto
 import Foundation
-import LocalAuthentication
 import Security
 import Swift
-import UIKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 import os.log
 import os
-public enum SecureTokenStorageError : Swift.String, Foundation.LocalizedError {
-  case UNKNOWN_ERROR
-  case GET_SECURE_TOKEN_ERROR
-  public var errorDescription: Swift.String? {
-    get
-  }
-  public init?(rawValue: Swift.String)
-  public typealias RawValue = Swift.String
-  public var rawValue: Swift.String {
-    get
-  }
-}
-public class CoreConnectionException : Swift.Error {
-  public init(message: Swift.String)
-  public init(message: Swift.String, innerException: any Swift.Error)
-  @objc deinit
-}
 public struct ApiError<E> : Swift.Codable where E : Swift.Decodable, E : Swift.Encodable {
   public var ErrorCode: E?
   public var ErrorMessage: Swift.String?
@@ -61,7 +41,7 @@ public class SecureTokenClient {
   public init(serverUrl: Swift.String)
   public init(serverUrl: Swift.String, tknEnvInfo: Swift.String)
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
-  nonisolated(nonsending) public func GetActivationCodeAsync(serverUrl: Swift.String, shortCode: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetActivationCodeErrors>
+  nonisolated(nonsending) public func GetActivationCodeAsync(shortCode: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetActivationCodeErrors>
   #endif
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
   nonisolated(nonsending) public func ActivateAsync(tntAlias: Swift.String, cstr: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaActivateUserErrors>
@@ -80,9 +60,6 @@ public class SecureTokenClient {
   #endif
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
   nonisolated(nonsending) public func GetChallengeAsync(tntAlias: Swift.String, usrAlias: Swift.String, tknAlias: Swift.String, chq: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetChallengeErrors>
-  #endif
-  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
-  nonisolated(nonsending) public func GetUserSessionTokenAsync(tntAlias: Swift.String, usrAlias: Swift.String, tknAlias: Swift.String, otp: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetUserSessionTokenErrors>
   #endif
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
   nonisolated(nonsending) public func GetSecureTokenSessionTokenAsync(tntAlias: Swift.String, usrAlias: Swift.String, tknAlias: Swift.String, otp: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetSecureTokenSessionTokenErrors>
@@ -2433,12 +2410,11 @@ public class APIClient {
   public static var `default`: TrustBuilderMfaLibSwift.APIClient
   public var behaviours: [any TrustBuilderMfaLibSwift.RequestBehaviour]
   public var baseURL: Swift.String
-  public var sessionManager: Alamofire.Session
   public var defaultHeaders: [Swift.String : Swift.String]
   public var jsonDecoder: Foundation.JSONDecoder
   public var jsonEncoder: Foundation.JSONEncoder
   public var decodingQueue: Dispatch.DispatchQueue
-  public init(baseURL: Swift.String, sessionManager: Alamofire.Session = .default, defaultHeaders: [Swift.String : Swift.String] = [:], behaviours: [any TrustBuilderMfaLibSwift.RequestBehaviour] = [])
+  public init(baseURL: Swift.String, defaultHeaders: [Swift.String : Swift.String] = [:], behaviours: [any TrustBuilderMfaLibSwift.RequestBehaviour] = [])
   @discardableResult
   public func makeRequest<T>(_ request: TrustBuilderMfaLibSwift.APIRequest<T>, behaviours: [any TrustBuilderMfaLibSwift.RequestBehaviour] = [], completionQueue: Dispatch.DispatchQueue = DispatchQueue.main, complete: @escaping (TrustBuilderMfaLibSwift.APIResponse<T>) -> Swift.Void) -> TrustBuilderMfaLibSwift.CancellableRequest? where T : TrustBuilderMfaLibSwift.APIResponseValue
   @objc deinit
@@ -2666,10 +2642,6 @@ extension TrustBuilderMfaLibSwift.APIRequest {
 extension TrustBuilderMfaLibSwift.APIService {
   public func asAny() -> TrustBuilderMfaLibSwift.APIService<TrustBuilderMfaLibSwift.AnyResponseValue>
 }
-@_hasMissingDesignatedInitializers public class ArgumentChecker {
-  public static func CheckNotNull(o: Any?, paramName: Swift.String) throws
-  @objc deinit
-}
 @_hasMissingDesignatedInitializers public class GeneratorLibCaller {
   public func GetSecureTokenChallengeRequestAsync(secureToken: TrustBuilderMfaLibSwift.SecureToken, scope: Swift.String, cnxAlias: Swift.String? = nil, data: TrustBuilderMfaLibSwift.SessionData? = nil) throws -> Swift.String
   public func GenerateOtpAsync(host: any TrustBuilderMfaLibSwift.IHost, secureToken: inout TrustBuilderMfaLibSwift.SecureToken, challenge: TrustBuilderMfaLibSwift.ChallengeToken, cred: TrustBuilderMfaLibSwift.Cred, data: TrustBuilderMfaLibSwift.SessionData? = nil, businessData: Foundation.Data? = nil) throws -> Swift.String
@@ -2769,12 +2741,10 @@ public enum KeyFormat : Swift.String, Swift.Codable, Swift.RawRepresentable {
     get
   }
 }
-public struct UpdatableHostInfo : Swift.Encodable {
-  public var osVersion: Swift.String
-  public var libVersion: Swift.String
-  public var appVersion: Swift.String
-  public static func GetUpdatableHostInfo(host: any TrustBuilderMfaLibSwift.IHost) throws -> Swift.String
-  public func encode(to encoder: any Swift.Encoder) throws
+@_hasMissingDesignatedInitializers public class SessionTokenCacheService {
+  public func get(tknAlias: Swift.String) -> Swift.String?
+  public func put(tknAlias: Swift.String, token: Swift.String, expMillis: Swift.Int)
+  @objc deinit
 }
 public struct ApplicationInfo {
   public var id: Swift.String
@@ -2838,7 +2808,7 @@ public protocol IHost {
 public protocol ISecureTokenClient {
   func setup(serverUrl: Swift.String)
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
-  nonisolated(nonsending) func getActivationCode(serverUrl: Swift.String, shortCode: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetActivationCodeErrors>
+  nonisolated(nonsending) func getActivationCode(shortCode: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetActivationCodeErrors>
   #endif
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
   nonisolated(nonsending) func activate(tntAlias: Swift.String, cstr: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaActivateUserErrors>
@@ -2857,9 +2827,6 @@ public protocol ISecureTokenClient {
   #endif
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
   nonisolated(nonsending) func getChallenge(tntAlias: Swift.String, usrAlias: Swift.String, tknAlias: Swift.String, chq: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetChallengeErrors>
-  #endif
-  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
-  nonisolated(nonsending) func getUserSessionToken(tntAlias: Swift.String, usrAlias: Swift.String, tknAlias: Swift.String, otp: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetUserSessionTokenErrors>
   #endif
   #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
   nonisolated(nonsending) func getSecureTokenSessionToken(tntAlias: Swift.String, usrAlias: Swift.String, tknAlias: Swift.String, otp: Swift.String) async throws -> TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetSecureTokenSessionTokenErrors>
@@ -3002,21 +2969,7 @@ public class SecureTokenManager {
   public init(rsaDecryptor: any TrustBuilderMfaLibSwift.IRsaDecryptor)
   public func Create(name: Swift.String, serverUrl: Swift.String) throws -> TrustBuilderMfaLibSwift.SecureToken
   public func Initialize(secTok: TrustBuilderMfaLibSwift.SecureToken, axp: TrustBuilderMfaLibSwift.ActivationPackageToken) throws -> TrustBuilderMfaLibSwift.SecureToken
-  public func Sync(secTok: TrustBuilderMfaLibSwift.SecureToken, axp: TrustBuilderMfaLibSwift.ActivationPackageToken) -> TrustBuilderMfaLibSwift.SecureToken
   @objc deinit
-}
-public struct Token : Swift.Codable {
-  public var alias: Swift.String
-  public var k0: Swift.String
-  public var k1: Swift.String
-  public var tntPubKey: Swift.String
-  public var tknPubKey: Swift.String
-  public var tknPrivKey: Foundation.Data
-  public var name: Swift.String
-  public var scrib: Swift.String
-  public var parameters: TrustBuilderMfaLibSwift.TokenParameters
-  public func encode(to encoder: any Swift.Encoder) throws
-  public init(from decoder: any Swift.Decoder) throws
 }
 public enum ResetCodeDistributionMode : Swift.String, Swift.Codable {
   case EMAIL
@@ -3926,50 +3879,12 @@ public class ChallengeVerifier : TrustBuilderMfaLibSwift.IChallengeVerifier {
   public func Make(axc: TrustBuilderMfaLibSwift.ActivationCodeToken, axcToken: Swift.String?, serial: Foundation.Data?, name: Swift.String?, tknSignPub: Swift.String?, tknEncPub: Swift.String?, tknType: Swift.String?, libVersion: Swift.String?, appName: Swift.String?, appId: Swift.String?, appVersion: Swift.String?, appBrowser: Swift.String?, appType: Swift.String?, osName: Swift.String?, osVersion: Swift.String?, cnxAlias: Swift.String?, secretCode: Foundation.Data?, keyHandler: any TrustBuilderMfaLibSwift.IKeyHandler) -> Swift.String
   @objc deinit
 }
-public enum LibProtocolVersion : Swift.Int {
-  case ONE, SECOND, THREE
-  public init?(rawValue: Swift.Int)
-  public typealias RawValue = Swift.Int
-  public var rawValue: Swift.Int {
-    get
-  }
-}
 @_hasMissingDesignatedInitializers public class OtpFactory {
   public func Make(challenge: TrustBuilderMfaLibSwift.ChallengeToken, credType: TrustBuilderMfaLibSwift.CredTypeEnum, scrib: Swift.String, resp: Swift.String, tknPrivKey: Swift.String, tntPubKey: Swift.String, data: TrustBuilderMfaLibSwift.SessionData? = nil, businessData: Foundation.Data? = nil, tknEnv: TrustBuilderMfaLibSwift.OtpTokenEnv?) -> Swift.String
   @objc deinit
 }
 public struct SessionTokenVerifier : TrustBuilderMfaLibSwift.ISessionTokenVerifier {
   public func Verify(sessionToken: Swift.String?) throws -> TrustBuilderMfaLibSwift.SessionToken
-}
-@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BioKeyIsRequiredExcption : TrustBuilderMfaLibSwift.GeneratorException {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class ChallengeAliasDoesNotMatchDeviceException {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class ChallengeScopeIsInvalidException {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class ChallengeTntAliasDoesNotMatchDeviceExceptio {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class ChallengeUsrLoginDoesNotMatchDeviceException {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class GeneratorException : Swift.Error {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class InvalidJwtFormatException {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class SecretCodeDoesNotMatchFormatException {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class SecretCodeIsRequiredException {
-  @objc deinit
-}
-@_hasMissingDesignatedInitializers public class SessionTokenIsRequiredException {
-  @objc deinit
 }
 public enum CredTypeEnum : Swift.String, Swift.Codable, Swift.RawRepresentable {
   case SECRET_CODE, BIO, SECURE_TOKEN_ONLY
@@ -3984,10 +3899,6 @@ public class InternalKeyHandler : TrustBuilderMfaLibSwift.IKeyHandler {
   public func GetPrivate() -> Swift.String
   public func GetPublic() -> Swift.String
   @objc deinit
-}
-public protocol IStorage {
-  func Save(dataToStore: Swift.String)
-  func Load() -> Swift.String
 }
 @_hasMissingDesignatedInitializers public class OtpGeneratorService {
   public func GenerateOtp(secretCode: Foundation.Data, challenge: Foundation.Data, k0: Foundation.Data, k1: Foundation.Data, serial: Foundation.Data) -> Swift.String
@@ -4184,15 +4095,6 @@ public enum CredType : Swift.String, Swift.Codable {
     get
   }
 }
-@_hasMissingDesignatedInitializers public class FilterStatus : Swift.Encodable, Swift.Decodable {
-  public var filname: Swift.String?
-  public var fltname: Swift.String?
-  public var status: Swift.String?
-  public var err: Swift.String?
-  @objc deinit
-  public func encode(to encoder: any Swift.Encoder) throws
-  required public init(from decoder: any Swift.Decoder) throws
-}
 public enum PubKeyFormat : Swift.String, Swift.Codable {
   case SPKI
   case PKCS1
@@ -4262,11 +4164,6 @@ public protocol BaseToken : Swift.Decodable, Swift.Encodable {
   var exp: Foundation.Date? { get set }
   func BuildHeaders() -> [Swift.String : Any]
 }
-public class BaseTokenHeader : Swift.Decodable {
-  public init()
-  @objc deinit
-  required public init(from decoder: any Swift.Decoder) throws
-}
 public protocol IKeyHandler {
   func GetPrivate() -> Swift.String
   func GetPublic() -> Swift.String
@@ -4294,9 +4191,6 @@ public class GeneratorLib {
   public static let version: Swift.String
   @objc deinit
 }
-extension TrustBuilderMfaLibSwift.SecureTokenStorageError : Swift.Equatable {}
-extension TrustBuilderMfaLibSwift.SecureTokenStorageError : Swift.Hashable {}
-extension TrustBuilderMfaLibSwift.SecureTokenStorageError : Swift.RawRepresentable {}
 extension TrustBuilderMfaLibSwift.MfaActivateUserErrors : Swift.Hashable {}
 extension TrustBuilderMfaLibSwift.MfaActivateUserErrors : Swift.RawRepresentable {}
 extension TrustBuilderMfaLibSwift.MfaAddSecureTokenErrors : Swift.Hashable {}
@@ -4412,9 +4306,6 @@ extension TrustBuilderMfaLibSwift.CredMode : Swift.Hashable {}
 extension TrustBuilderMfaLibSwift.KeypadMode : Swift.Equatable {}
 extension TrustBuilderMfaLibSwift.KeypadMode : Swift.Hashable {}
 extension TrustBuilderMfaLibSwift.KeypadMode : Swift.RawRepresentable {}
-extension TrustBuilderMfaLibSwift.LibProtocolVersion : Swift.Equatable {}
-extension TrustBuilderMfaLibSwift.LibProtocolVersion : Swift.Hashable {}
-extension TrustBuilderMfaLibSwift.LibProtocolVersion : Swift.RawRepresentable {}
 extension TrustBuilderMfaLibSwift.CredTypeEnum : Swift.Equatable {}
 extension TrustBuilderMfaLibSwift.CredTypeEnum : Swift.Hashable {}
 extension TrustBuilderMfaLibSwift.CredType : Swift.Equatable {}

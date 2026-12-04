@@ -4,165 +4,132 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>Frameworks/SwiftyRSA.framework/Info.plist</key>
-		<data>
-		6+om8LtNXqNKQNkgENUz+NEXg4M=
-		</data>
-		<key>Frameworks/SwiftyRSA.framework/SwiftyRSA</key>
-		<data>
-		0OwF6g4XSTA3oRlcDkOsi384ILA=
-		</data>
-		<key>Frameworks/SwiftyRSA.framework/_CodeSignature/CodeResources</key>
-		<data>
-		94hHTwNAfxTYITIv/EwjOOMkNtU=
-		</data>
 		<key>Info.plist</key>
 		<data>
-		3EtCSgY8ADkEOOGq0GjaitufMlc=
+		k2SEv0xeqb3f+uN0tZ/y3yBzW6M=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		maYSYzFCR5qEmbo4KCRY5mlXnTk=
+		jj5d90LGxWQrQoHzr/9ek6mDHoQ=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		klkoNog9OqhHBFoeQq8FXlMRyVg=
+		dDE1kLfWWsFyzZWj+Xidqceu28Y=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		JJmkf5vWIiYDOwzmJP+/kbcMsSU=
+		cjQOAVchPqS/3nsu/iG7e2Fgn2U=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		klkoNog9OqhHBFoeQq8FXlMRyVg=
+		dDE1kLfWWsFyzZWj+Xidqceu28Y=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mjcvrpej+edvRBQZ945x74kx0Ik=
+		gHk8qsXeInsyWbuDQn6pJo9wEuE=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		maYSYzFCR5qEmbo4KCRY5mlXnTk=
+		jj5d90LGxWQrQoHzr/9ek6mDHoQ=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		fyazSmvO+kpCC0lAq3CVNSm/ygY=
+		rAFetwx7WqJbZIWDaAsb2ujqgYA=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ZfBuZPca1AigmuO+ggyH95jMjqk=
+		sm96c+qkB5BEvUm4v3W1tp+4v/0=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		fyazSmvO+kpCC0lAq3CVNSm/ygY=
+		rAFetwx7WqJbZIWDaAsb2ujqgYA=
 		</data>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		HoqsXc9Gd4bOs+ZWUy8xSyYFyLE=
+		yFvle+J1EFwbfXAAgEATJf9hDRI=
 		</data>
 		<key>version.xcconfig</key>
 		<data>
-		cY4snEvIAh2P8IsV/Cjz1Xw4rTY=
+		XCrLLk2zW4kJRq0hNJjjT7E3f10=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>Frameworks/SwiftyRSA.framework/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0nsLXAyMaSPJ4/TJmCFf17fwfAkwj11InJCc6pddKN4=
-			</data>
-		</dict>
-		<key>Frameworks/SwiftyRSA.framework/SwiftyRSA</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			3wyfRF6epgkqCL4FYSypcrDBP63M4yRy3LZcePolbMo=
-			</data>
-		</dict>
-		<key>Frameworks/SwiftyRSA.framework/_CodeSignature/CodeResources</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+csbJ8MaBn1gt2l+lSDDHez30eHwuvvMftsM3z6XMGE=
-			</data>
-		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e6xpKxNz3DWZa3Nhr3hwQ2NrixkySPxbru5gcSLxAho=
+			a1pJjvyRyVHIV9JR2KW0YfZsxlfsamKrto36HoqLnbY=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ikze3B1+DGnamgFezw6JY6+lgy3EeFyjUQPt6WSfWeA=
+			/Z3iYY3nUuc+AqTNiMyMDjtTOc52/gCjiWdjSx7oOEQ=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dSJ1VMqsvkD55n2dyc0MUWcPl70doksCER78ksqe/Qg=
+			zPa0VMdnqTWEV11lCq9sge56whbkD5GlnhY3B1PgEoE=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ikze3B1+DGnamgFezw6JY6+lgy3EeFyjUQPt6WSfWeA=
+			/Z3iYY3nUuc+AqTNiMyMDjtTOc52/gCjiWdjSx7oOEQ=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gidqjxtcZIQLNTo4f+Ab8Y5empLOC9exg62f6g6MqYk=
+			m2lkE5Lb90mDqq/6MvyVtuicvw67yE2EQYqNYSIJUiM=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e6xpKxNz3DWZa3Nhr3hwQ2NrixkySPxbru5gcSLxAho=
+			a1pJjvyRyVHIV9JR2KW0YfZsxlfsamKrto36HoqLnbY=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sSttiGR2fs2lqrClFSibyuA+0fJJwpGuZx8nh5Ocmps=
+			dJOlS0ldwx5Rm7w1OwLxT+BnJWuCbaX/b1/N5d+WeAE=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R4mSC3kB3QqDneFnfY2l/I21hBBz3HQXV5LYLcDkyMI=
+			3A+t2qomRKfnG+xjC/ZwBn7iTm4OpBWDT/rp21RcWMw=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sSttiGR2fs2lqrClFSibyuA+0fJJwpGuZx8nh5Ocmps=
+			dJOlS0ldwx5Rm7w1OwLxT+BnJWuCbaX/b1/N5d+WeAE=
 			</data>
 		</dict>
 		<key>Modules/TrustBuilderMfaLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			k1Vww6J+vZVrHKlVX4Xiz92kaUjzbkPiTeVJY8FI90Q=
+			tPkluDEIk54n30Men2odsqjoKJTr0O0yVe82DdyUF14=
 			</data>
 		</dict>
 		<key>version.xcconfig</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IAUBUJsbO8TwdSPAVGXzlTBMxRi71szEp038dGiAyHg=
+			WNlSGquh++sDYM0B7byl4EM8OEQ0bzZwCxiVlNeTfgo=
 			</data>
 		</dict>
 	</dict>
