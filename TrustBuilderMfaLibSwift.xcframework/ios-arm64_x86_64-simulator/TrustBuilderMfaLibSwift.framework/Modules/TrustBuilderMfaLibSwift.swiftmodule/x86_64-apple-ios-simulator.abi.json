@@ -16,434 +16,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "SecureTokenStorageError",
-        "printedName": "SecureTokenStorageError",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "UNKNOWN_ERROR",
-            "printedName": "UNKNOWN_ERROR",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(TrustBuilderMfaLibSwift.SecureTokenStorageError.Type) -> TrustBuilderMfaLibSwift.SecureTokenStorageError",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "SecureTokenStorageError",
-                    "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError",
-                    "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "SecureTokenStorageError",
-                        "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError",
-                        "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO13UNKNOWN_ERRORyA2CmF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO13UNKNOWN_ERRORyA2CmF",
-            "moduleName": "TrustBuilderMfaLibSwift"
-          },
-          {
-            "kind": "Var",
-            "name": "GET_SECURE_TOKEN_ERROR",
-            "printedName": "GET_SECURE_TOKEN_ERROR",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(TrustBuilderMfaLibSwift.SecureTokenStorageError.Type) -> TrustBuilderMfaLibSwift.SecureTokenStorageError",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "SecureTokenStorageError",
-                    "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError",
-                    "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "SecureTokenStorageError",
-                        "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError",
-                        "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO22GET_SECURE_TOKEN_ERRORyA2CmF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO22GET_SECURE_TOKEN_ERRORyA2CmF",
-            "moduleName": "TrustBuilderMfaLibSwift"
-          },
-          {
-            "kind": "Var",
-            "name": "errorDescription",
-            "printedName": "errorDescription",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO16errorDescriptionSSSgvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO16errorDescriptionSSSgvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO16errorDescriptionSSSgvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO16errorDescriptionSSSgvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(rawValue:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "SecureTokenStorageError",
-                    "printedName": "TrustBuilderMfaLibSwift.SecureTokenStorageError",
-                    "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO8rawValueACSgSS_tcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO8rawValueACSgSS_tcfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Var",
-            "name": "rawValue",
-            "printedName": "rawValue",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO8rawValueSSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO8rawValueSSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO8rawValueSSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO8rawValueSSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          }
-        ],
-        "declKind": "Enum",
-        "usr": "s:23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO",
-        "mangledName": "$s23TrustBuilderMfaLibSwift23SecureTokenStorageErrorO",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "enumRawTypeName": "String",
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "RawRepresentable",
-            "printedName": "RawRepresentable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "RawValue",
-                "printedName": "RawValue",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:SY",
-            "mangledName": "$sSY"
-          },
-          {
-            "kind": "Conformance",
-            "name": "LocalizedError",
-            "printedName": "LocalizedError",
-            "usr": "s:10Foundation14LocalizedErrorP",
-            "mangledName": "$s10Foundation14LocalizedErrorP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Error",
-            "printedName": "Error",
-            "usr": "s:s5ErrorP",
-            "mangledName": "$ss5ErrorP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "CoreConnectionException",
-        "printedName": "CoreConnectionException",
-        "children": [
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(message:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "CoreConnectionException",
-                "printedName": "TrustBuilderMfaLibSwift.CoreConnectionException",
-                "usr": "s:23TrustBuilderMfaLibSwift23CoreConnectionExceptionC"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift23CoreConnectionExceptionC7messageACSS_tcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift23CoreConnectionExceptionC7messageACSS_tcfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(message:innerException:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "CoreConnectionException",
-                "printedName": "TrustBuilderMfaLibSwift.CoreConnectionException",
-                "usr": "s:23TrustBuilderMfaLibSwift23CoreConnectionExceptionC"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Error",
-                "printedName": "any Swift.Error",
-                "usr": "s:s5ErrorP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift23CoreConnectionExceptionC7message05innerH0ACSS_s5Error_ptcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift23CoreConnectionExceptionC7message05innerH0ACSS_s5Error_ptcfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "init_kind": "Designated"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift23CoreConnectionExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift23CoreConnectionExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Error",
-            "printedName": "Error",
-            "usr": "s:s5ErrorP",
-            "mangledName": "$ss5ErrorP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "ApiError",
         "printedName": "ApiError",
         "children": [
@@ -1436,6 +1008,23 @@
         "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
+        "kind": "Import",
+        "name": "Alamofire",
+        "printedName": "Alamofire",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "ClientCaller",
         "printedName": "ClientCaller",
@@ -1548,6 +1137,43 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
+        "kind": "Import",
+        "name": "Alamofire",
+        "printedName": "Alamofire",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Alamofire",
+        "printedName": "Alamofire",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "SecureTokenClient",
         "printedName": "SecureTokenClient",
@@ -1575,9 +1201,10 @@
             "mangledName": "$s23TrustBuilderMfaLibSwift17SecureTokenClientC9serverUrlACSS_tcfc",
             "moduleName": "TrustBuilderMfaLibSwift",
             "declAttributes": [
+              "Convenience",
               "AccessControl"
             ],
-            "init_kind": "Designated"
+            "init_kind": "Convenience"
           },
           {
             "kind": "Constructor",
@@ -1608,14 +1235,15 @@
             "mangledName": "$s23TrustBuilderMfaLibSwift17SecureTokenClientC9serverUrl10tknEnvInfoACSS_SStcfc",
             "moduleName": "TrustBuilderMfaLibSwift",
             "declAttributes": [
+              "Convenience",
               "AccessControl"
             ],
-            "init_kind": "Designated"
+            "init_kind": "Convenience"
           },
           {
             "kind": "Function",
             "name": "GetActivationCodeAsync",
-            "printedName": "GetActivationCodeAsync(serverUrl:shortCode:)",
+            "printedName": "GetActivationCodeAsync(shortCode:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -1642,17 +1270,11 @@
                 "name": "String",
                 "printedName": "Swift.String",
                 "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
               }
             ],
             "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift17SecureTokenClientC22GetActivationCodeAsync9serverUrl05shortK0AA11ApiResponseVyAA0ckQ6EntityCAA0cijK6ErrorsOGSS_SStYaKF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift17SecureTokenClientC22GetActivationCodeAsync9serverUrl05shortK0AA11ApiResponseVyAA0ckQ6EntityCAA0cijK6ErrorsOGSS_SStYaKF",
+            "usr": "s:23TrustBuilderMfaLibSwift17SecureTokenClientC22GetActivationCodeAsync05shortK0AA11ApiResponseVyAA0ckO6EntityCAA0cijK6ErrorsOGSS_tYaKF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift17SecureTokenClientC22GetActivationCodeAsync05shortK0AA11ApiResponseVyAA0ckO6EntityCAA0cijK6ErrorsOGSS_tYaKF",
             "moduleName": "TrustBuilderMfaLibSwift",
             "declAttributes": [
               "Nonisolated",
@@ -2008,67 +1630,6 @@
             "declKind": "Func",
             "usr": "s:23TrustBuilderMfaLibSwift17SecureTokenClientC17GetChallengeAsync8tntAlias03usrM003tknM03chqAA11ApiResponseVyAA0c4CodeR6EntityCAA0ciJ6ErrorsOGSS_S3StYaKF",
             "mangledName": "$s23TrustBuilderMfaLibSwift17SecureTokenClientC17GetChallengeAsync8tntAlias03usrM003tknM03chqAA11ApiResponseVyAA0c4CodeR6EntityCAA0ciJ6ErrorsOGSS_S3StYaKF",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "Nonisolated",
-              "AccessControl"
-            ],
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "GetUserSessionTokenAsync",
-            "printedName": "GetUserSessionTokenAsync(tntAlias:usrAlias:tknAlias:otp:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ApiResponse",
-                "printedName": "TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetUserSessionTokenErrors>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "MfaCodeResponseEntity",
-                    "printedName": "TrustBuilderMfaLibSwift.MfaCodeResponseEntity",
-                    "usr": "s:23TrustBuilderMfaLibSwift0C18CodeResponseEntityC"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "MfaGetUserSessionTokenErrors",
-                    "printedName": "TrustBuilderMfaLibSwift.MfaGetUserSessionTokenErrors",
-                    "usr": "s:23TrustBuilderMfaLibSwift0C25GetUserSessionTokenErrorsO"
-                  }
-                ],
-                "usr": "s:23TrustBuilderMfaLibSwift11ApiResponseV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift17SecureTokenClientC014GetUserSessionG5Async8tntAlias03usrN003tknN03otpAA11ApiResponseVyAA0c4CodeS6EntityCAA0cijkG6ErrorsOGSS_S3StYaKF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift17SecureTokenClientC014GetUserSessionG5Async8tntAlias03usrN003tknN03otpAA11ApiResponseVyAA0c4CodeS6EntityCAA0cijkG6ErrorsOGSS_S3StYaKF",
             "moduleName": "TrustBuilderMfaLibSwift",
             "declAttributes": [
               "Nonisolated",
@@ -3069,6 +2630,7 @@
         "declAttributes": [
           "AccessControl"
         ],
+        "hasMissingDesignatedInitializers": true,
         "conformances": [
           {
             "kind": "Conformance",
@@ -84819,7 +84381,10 @@
         "name": "Alamofire",
         "printedName": "Alamofire",
         "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift"
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "AccessControl"
+        ]
       },
       {
         "kind": "TypeDecl",
@@ -85117,92 +84682,6 @@
                 "declKind": "Accessor",
                 "usr": "s:23TrustBuilderMfaLibSwift9APIClientC7baseURLSSvM",
                 "mangledName": "$s23TrustBuilderMfaLibSwift9APIClientC7baseURLSSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "sessionManager",
-            "printedName": "sessionManager",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Session",
-                "printedName": "Alamofire.Session",
-                "usr": "s:9Alamofire7SessionC"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Session",
-                    "printedName": "Alamofire.Session",
-                    "usr": "s:9Alamofire7SessionC"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Session",
-                    "printedName": "Alamofire.Session",
-                    "usr": "s:9Alamofire7SessionC"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift9APIClientC14sessionManager9Alamofire7SessionCvM",
                 "moduleName": "TrustBuilderMfaLibSwift",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -85598,7 +85077,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(baseURL:sessionManager:defaultHeaders:behaviours:)",
+            "printedName": "init(baseURL:defaultHeaders:behaviours:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -85611,13 +85090,6 @@
                 "name": "String",
                 "printedName": "Swift.String",
                 "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Session",
-                "printedName": "Alamofire.Session",
-                "hasDefaultArg": true,
-                "usr": "s:9Alamofire7SessionC"
               },
               {
                 "kind": "TypeNominal",
@@ -85657,8 +85129,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift9APIClientC7baseURL14sessionManager14defaultHeaders10behavioursACSS_9Alamofire7SessionCSDyS2SGSayAA16RequestBehaviour_pGtcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift9APIClientC7baseURL14sessionManager14defaultHeaders10behavioursACSS_9Alamofire7SessionCSDyS2SGSayAA16RequestBehaviour_pGtcfc",
+            "usr": "s:23TrustBuilderMfaLibSwift9APIClientC7baseURL14defaultHeaders10behavioursACSS_SDyS2SGSayAA16RequestBehaviour_pGtcfc",
+            "mangledName": "$s23TrustBuilderMfaLibSwift9APIClientC7baseURL14defaultHeaders10behavioursACSS_SDyS2SGSayAA16RequestBehaviour_pGtcfc",
             "moduleName": "TrustBuilderMfaLibSwift",
             "declAttributes": [
               "AccessControl"
@@ -87759,13 +87231,6 @@
         "declAttributes": [
           "RawDocComment"
         ]
-      },
-      {
-        "kind": "Import",
-        "name": "Alamofire",
-        "printedName": "Alamofire",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "TypeDecl",
@@ -91712,76 +91177,13 @@
         ]
       },
       {
-        "kind": "TypeDecl",
-        "name": "ArgumentChecker",
-        "printedName": "ArgumentChecker",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "CheckNotNull",
-            "printedName": "CheckNotNull(o:paramName:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Any?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProtocolComposition",
-                    "printedName": "Any"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift15ArgumentCheckerC12CheckNotNull1o9paramNameyypSg_SStKFZ",
-            "mangledName": "$s23TrustBuilderMfaLibSwift15ArgumentCheckerC12CheckNotNull1o9paramNameyypSg_SStKFZ",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift15ArgumentCheckerC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift15ArgumentCheckerC",
+        "kind": "Import",
+        "name": "Alamofire",
+        "printedName": "Alamofire",
+        "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift",
         "declAttributes": [
           "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
         ]
       },
       {
@@ -91796,13 +91198,10 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "Import",
@@ -91997,6 +91396,33 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "InstanceResolver",
         "printedName": "InstanceResolver",
@@ -92118,6 +91544,16 @@
       },
       {
         "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -92125,6 +91561,23 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "TypeDecl",
@@ -92849,6 +92302,13 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "os.log",
+        "printedName": "os.log",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "TypeDecl",
@@ -94100,298 +93560,56 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
         "kind": "TypeDecl",
-        "name": "UpdatableHostInfo",
-        "printedName": "UpdatableHostInfo",
+        "name": "SessionTokenCacheService",
+        "printedName": "SessionTokenCacheService",
         "children": [
           {
-            "kind": "Var",
-            "name": "osVersion",
-            "printedName": "osVersion",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV9osVersionSSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "libVersion",
-            "printedName": "libVersion",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10libVersionSSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "appVersion",
-            "printedName": "appVersion",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV10appVersionSSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
             "kind": "Function",
-            "name": "GetUpdatableHostInfo",
-            "printedName": "GetUpdatableHostInfo(host:)",
+            "name": "get",
+            "printedName": "get(tknAlias:)",
             "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
               {
                 "kind": "TypeNominal",
                 "name": "String",
                 "printedName": "Swift.String",
                 "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "IHost",
-                "printedName": "any TrustBuilderMfaLibSwift.IHost",
-                "usr": "s:23TrustBuilderMfaLibSwift5IHostP"
               }
             ],
             "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV03GetfgH04hostSSAA5IHost_p_tKFZ",
-            "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV03GetfgH04hostSSAA5IHost_p_tKFZ",
+            "usr": "s:23TrustBuilderMfaLibSwift24SessionTokenCacheServiceC3get8tknAliasSSSgSS_tF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift24SessionTokenCacheServiceC3get8tknAliasSSSgSS_tF",
             "moduleName": "TrustBuilderMfaLibSwift",
-            "static": true,
             "declAttributes": [
               "AccessControl"
             ],
-            "throwing": true,
             "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
-            "name": "encode",
-            "printedName": "encode(to:)",
+            "name": "put",
+            "printedName": "put(tknAlias:token:expMillis:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -94400,27 +93618,41 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "Encoder",
-                "printedName": "any Swift.Encoder",
-                "usr": "s:s7EncoderP"
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
               }
             ],
             "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV6encode2toys7Encoder_p_tKF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV6encode2toys7Encoder_p_tKF",
+            "usr": "s:23TrustBuilderMfaLibSwift24SessionTokenCacheServiceC3put8tknAlias5token9expMillisySS_SSSitF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift24SessionTokenCacheServiceC3put8tknAlias5token9expMillisySS_SSSitF",
             "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "throwing": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
             "funcSelfKind": "NonMutating"
           }
         ],
-        "declKind": "Struct",
-        "usr": "s:23TrustBuilderMfaLibSwift17UpdatableHostInfoV",
-        "mangledName": "$s23TrustBuilderMfaLibSwift17UpdatableHostInfoV",
+        "declKind": "Class",
+        "usr": "s:23TrustBuilderMfaLibSwift24SessionTokenCacheServiceC",
+        "mangledName": "$s23TrustBuilderMfaLibSwift24SessionTokenCacheServiceC",
         "moduleName": "TrustBuilderMfaLibSwift",
         "declAttributes": [
           "AccessControl"
         ],
+        "hasMissingDesignatedInitializers": true,
         "conformances": [
           {
             "kind": "Conformance",
@@ -94428,13 +93660,6 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Encodable",
-            "printedName": "Encodable",
-            "usr": "s:SE",
-            "mangledName": "$sSE"
           },
           {
             "kind": "Conformance",
@@ -94471,6 +93696,13 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "Import",
@@ -97315,7 +96547,7 @@
           {
             "kind": "Function",
             "name": "getActivationCode",
-            "printedName": "getActivationCode(serverUrl:shortCode:)",
+            "printedName": "getActivationCode(shortCode:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -97342,17 +96574,11 @@
                 "name": "String",
                 "printedName": "Swift.String",
                 "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
               }
             ],
             "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift18ISecureTokenClientP17getActivationCode9serverUrl05shortK0AA11ApiResponseVyAA0ckP6EntityCAA0c3GetjK6ErrorsOGSS_SStYaKF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift18ISecureTokenClientP17getActivationCode9serverUrl05shortK0AA11ApiResponseVyAA0ckP6EntityCAA0c3GetjK6ErrorsOGSS_SStYaKF",
+            "usr": "s:23TrustBuilderMfaLibSwift18ISecureTokenClientP17getActivationCode05shortK0AA11ApiResponseVyAA0ckN6EntityCAA0c3GetjK6ErrorsOGSS_tYaKF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift18ISecureTokenClientP17getActivationCode05shortK0AA11ApiResponseVyAA0ckN6EntityCAA0c3GetjK6ErrorsOGSS_tYaKF",
             "moduleName": "TrustBuilderMfaLibSwift",
             "genericSig": "<τ_0_0 where τ_0_0 : TrustBuilderMfaLibSwift.ISecureTokenClient>",
             "sugared_genericSig": "<Self where Self : TrustBuilderMfaLibSwift.ISecureTokenClient>",
@@ -97725,70 +96951,6 @@
             "declKind": "Func",
             "usr": "s:23TrustBuilderMfaLibSwift18ISecureTokenClientP12getChallenge8tntAlias03usrL003tknL03chqAA11ApiResponseVyAA0c4CodeQ6EntityCAA0c3GetJ6ErrorsOGSS_S3StYaKF",
             "mangledName": "$s23TrustBuilderMfaLibSwift18ISecureTokenClientP12getChallenge8tntAlias03usrL003tknL03chqAA11ApiResponseVyAA0c4CodeQ6EntityCAA0c3GetJ6ErrorsOGSS_S3StYaKF",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "genericSig": "<τ_0_0 where τ_0_0 : TrustBuilderMfaLibSwift.ISecureTokenClient>",
-            "sugared_genericSig": "<Self where Self : TrustBuilderMfaLibSwift.ISecureTokenClient>",
-            "protocolReq": true,
-            "declAttributes": [
-              "Nonisolated"
-            ],
-            "throwing": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getUserSessionToken",
-            "printedName": "getUserSessionToken(tntAlias:usrAlias:tknAlias:otp:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ApiResponse",
-                "printedName": "TrustBuilderMfaLibSwift.ApiResponse<TrustBuilderMfaLibSwift.MfaCodeResponseEntity, TrustBuilderMfaLibSwift.MfaGetUserSessionTokenErrors>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "MfaCodeResponseEntity",
-                    "printedName": "TrustBuilderMfaLibSwift.MfaCodeResponseEntity",
-                    "usr": "s:23TrustBuilderMfaLibSwift0C18CodeResponseEntityC"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "MfaGetUserSessionTokenErrors",
-                    "printedName": "TrustBuilderMfaLibSwift.MfaGetUserSessionTokenErrors",
-                    "usr": "s:23TrustBuilderMfaLibSwift0C25GetUserSessionTokenErrorsO"
-                  }
-                ],
-                "usr": "s:23TrustBuilderMfaLibSwift11ApiResponseV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift18ISecureTokenClientP014getUserSessionG08tntAlias03usrM003tknM03otpAA11ApiResponseVyAA0c4CodeR6EntityCAA0c3GetjkG6ErrorsOGSS_S3StYaKF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift18ISecureTokenClientP014getUserSessionG08tntAlias03usrM003tknM03otpAA11ApiResponseVyAA0c4CodeR6EntityCAA0c3GetjkG6ErrorsOGSS_S3StYaKF",
             "moduleName": "TrustBuilderMfaLibSwift",
             "genericSig": "<τ_0_0 where τ_0_0 : TrustBuilderMfaLibSwift.ISecureTokenClient>",
             "sugared_genericSig": "<Self where Self : TrustBuilderMfaLibSwift.ISecureTokenClient>",
@@ -99727,6 +98889,16 @@
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -102806,39 +101978,6 @@
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "Sync",
-            "printedName": "Sync(secTok:axp:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "SecureToken",
-                "printedName": "TrustBuilderMfaLibSwift.SecureToken",
-                "usr": "s:23TrustBuilderMfaLibSwift11SecureTokenV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "SecureToken",
-                "printedName": "TrustBuilderMfaLibSwift.SecureToken",
-                "usr": "s:23TrustBuilderMfaLibSwift11SecureTokenV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ActivationPackageToken",
-                "printedName": "TrustBuilderMfaLibSwift.ActivationPackageToken",
-                "usr": "s:23TrustBuilderMfaLibSwift22ActivationPackageTokenV"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift18SecureTokenManagerC4Sync6secTok3axpAA0fG0VAH_AA017ActivationPackageG0VtF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift18SecureTokenManagerC4Sync6secTok3axpAA0fG0VAH_AA017ActivationPackageG0VtF",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -102855,876 +101994,6 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "Token",
-        "printedName": "Token",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "alias",
-            "printedName": "alias",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV5aliasSSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5aliasSSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV5aliasSSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5aliasSSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV5aliasSSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5aliasSSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV5aliasSSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5aliasSSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "k0",
-            "printedName": "k0",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k0SSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k0SSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k0SSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k0SSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k0SSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k0SSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k0SSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k0SSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "k1",
-            "printedName": "k1",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k1SSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k1SSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k1SSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k1SSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k1SSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k1SSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV2k1SSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV2k1SSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "tntPubKey",
-            "printedName": "tntPubKey",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tntPubKeySSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "tknPubKey",
-            "printedName": "tknPubKey",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV9tknPubKeySSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "tknPrivKey",
-            "printedName": "tknPrivKey",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Data",
-                "printedName": "Foundation.Data",
-                "usr": "s:10Foundation4DataV"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10tknPrivKey10Foundation4DataVvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "name",
-            "printedName": "name",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV4nameSSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV4nameSSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV4nameSSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV4nameSSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV4nameSSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV4nameSSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV4nameSSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV4nameSSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "scrib",
-            "printedName": "scrib",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV5scribSSvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5scribSSvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV5scribSSvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5scribSSvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV5scribSSvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5scribSSvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV5scribSSvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV5scribSSvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "parameters",
-            "printedName": "parameters",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "TokenParameters",
-                "printedName": "TrustBuilderMfaLibSwift.TokenParameters",
-                "usr": "s:23TrustBuilderMfaLibSwift15TokenParametersV"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "TokenParameters",
-                    "printedName": "TrustBuilderMfaLibSwift.TokenParameters",
-                    "usr": "s:23TrustBuilderMfaLibSwift15TokenParametersV"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "TokenParameters",
-                    "printedName": "TrustBuilderMfaLibSwift.TokenParameters",
-                    "usr": "s:23TrustBuilderMfaLibSwift15TokenParametersV"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV10parametersAA0F10ParametersVvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Token",
-                "printedName": "TrustBuilderMfaLibSwift.Token",
-                "usr": "s:23TrustBuilderMfaLibSwift5TokenV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV4fromACs7Decoder_p_tKcfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "throwing": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "encode",
-            "printedName": "encode(to:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Encoder",
-                "printedName": "any Swift.Encoder",
-                "usr": "s:s7EncoderP"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift5TokenV6encode2toys7Encoder_p_tKF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV6encode2toys7Encoder_p_tKF",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Struct",
-        "usr": "s:23TrustBuilderMfaLibSwift5TokenV",
-        "mangledName": "$s23TrustBuilderMfaLibSwift5TokenV",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Encodable",
-            "printedName": "Encodable",
-            "usr": "s:SE",
-            "mangledName": "$sSE"
           },
           {
             "kind": "Conformance",
@@ -105906,6 +104175,13 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
         "kind": "TypeDecl",
         "name": "ActivationCodeGeneration",
         "printedName": "ActivationCodeGeneration",
@@ -106431,6 +104707,43 @@
             "declKind": "EnumElement",
             "usr": "s:23TrustBuilderMfaLibSwift30ActivationCodeGenerationErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
             "mangledName": "$s23TrustBuilderMfaLibSwift30ActivationCodeGenerationErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.ActivationCodeGenerationErrors.Type) -> TrustBuilderMfaLibSwift.ActivationCodeGenerationErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ActivationCodeGenerationErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.ActivationCodeGenerationErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift30ActivationCodeGenerationErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.ActivationCodeGenerationErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ActivationCodeGenerationErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.ActivationCodeGenerationErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift30ActivationCodeGenerationErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift30ActivationCodeGenerationErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift30ActivationCodeGenerationErrorsO16IW_INV_PARAM_ERRyA2CmF",
             "moduleName": "TrustBuilderMfaLibSwift"
           },
           {
@@ -107493,8 +105806,8 @@
       },
       {
         "kind": "Import",
-        "name": "os.log",
-        "printedName": "os.log",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
@@ -108098,6 +106411,43 @@
             "declKind": "EnumElement",
             "usr": "s:23TrustBuilderMfaLibSwift20AuthenticationErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
             "mangledName": "$s23TrustBuilderMfaLibSwift20AuthenticationErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.AuthenticationErrors.Type) -> TrustBuilderMfaLibSwift.AuthenticationErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AuthenticationErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.AuthenticationErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift20AuthenticationErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.AuthenticationErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AuthenticationErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.AuthenticationErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift20AuthenticationErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift20AuthenticationErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift20AuthenticationErrorsO16IW_INV_PARAM_ERRyA2CmF",
             "moduleName": "TrustBuilderMfaLibSwift"
           },
           {
@@ -111245,8 +109595,8 @@
       },
       {
         "kind": "Import",
-        "name": "os.log",
-        "printedName": "os.log",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
@@ -112088,6 +110438,43 @@
           },
           {
             "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.BiokeyRegistrationErrors.Type) -> TrustBuilderMfaLibSwift.BiokeyRegistrationErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BiokeyRegistrationErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.BiokeyRegistrationErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift24BiokeyRegistrationErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.BiokeyRegistrationErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BiokeyRegistrationErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.BiokeyRegistrationErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift24BiokeyRegistrationErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift24BiokeyRegistrationErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift24BiokeyRegistrationErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
             "name": "IW_UNKNOWN_ERR",
             "printedName": "IW_UNKNOWN_ERR",
             "children": [
@@ -112612,12 +110999,9 @@
             "moduleName": "TrustBuilderMfaLibSwift",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
               "Final",
-              "HasStorage",
               "AccessControl"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -112636,7 +111020,6 @@
                 "mangledName": "$s23TrustBuilderMfaLibSwift26BiokeyRegistrationServicesC20DefaultConfigurationACvgZ",
                 "moduleName": "TrustBuilderMfaLibSwift",
                 "static": true,
-                "implicit": true,
                 "declAttributes": [
                   "Final"
                 ],
@@ -112664,7 +111047,6 @@
                 "mangledName": "$s23TrustBuilderMfaLibSwift26BiokeyRegistrationServicesC20DefaultConfigurationACvsZ",
                 "moduleName": "TrustBuilderMfaLibSwift",
                 "static": true,
-                "implicit": true,
                 "declAttributes": [
                   "Final"
                 ],
@@ -113187,6 +111569,13 @@
       },
       {
         "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -113420,8 +111809,8 @@
       },
       {
         "kind": "Import",
-        "name": "os.log",
-        "printedName": "os.log",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
@@ -114025,6 +112414,43 @@
             "declKind": "EnumElement",
             "usr": "s:23TrustBuilderMfaLibSwift25InAppAuthenticationErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
             "mangledName": "$s23TrustBuilderMfaLibSwift25InAppAuthenticationErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.InAppAuthenticationErrors.Type) -> TrustBuilderMfaLibSwift.InAppAuthenticationErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InAppAuthenticationErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.InAppAuthenticationErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift25InAppAuthenticationErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.InAppAuthenticationErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InAppAuthenticationErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.InAppAuthenticationErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift25InAppAuthenticationErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift25InAppAuthenticationErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift25InAppAuthenticationErrorsO16IW_INV_PARAM_ERRyA2CmF",
             "moduleName": "TrustBuilderMfaLibSwift"
           },
           {
@@ -114641,8 +113067,8 @@
       },
       {
         "kind": "Import",
-        "name": "os.log",
-        "printedName": "os.log",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
@@ -115550,6 +113976,43 @@
             "declKind": "EnumElement",
             "usr": "s:23TrustBuilderMfaLibSwift18InAppSealingErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
             "mangledName": "$s23TrustBuilderMfaLibSwift18InAppSealingErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.InAppSealingErrors.Type) -> TrustBuilderMfaLibSwift.InAppSealingErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InAppSealingErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.InAppSealingErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift18InAppSealingErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.InAppSealingErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InAppSealingErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.InAppSealingErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift18InAppSealingErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift18InAppSealingErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift18InAppSealingErrorsO16IW_INV_PARAM_ERRyA2CmF",
             "moduleName": "TrustBuilderMfaLibSwift"
           },
           {
@@ -120358,8 +118821,8 @@
       },
       {
         "kind": "Import",
-        "name": "os.log",
-        "printedName": "os.log",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
@@ -121271,6 +119734,43 @@
           },
           {
             "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.SealingErrors.Type) -> TrustBuilderMfaLibSwift.SealingErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SealingErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.SealingErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift13SealingErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.SealingErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SealingErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.SealingErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift13SealingErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift13SealingErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift13SealingErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
             "name": "IW_UNKNOWN_ERR",
             "printedName": "IW_UNKNOWN_ERR",
             "children": [
@@ -122039,8 +120539,8 @@
       },
       {
         "kind": "Import",
-        "name": "os.log",
-        "printedName": "os.log",
+        "name": "os",
+        "printedName": "os",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
@@ -122607,6 +121107,43 @@
             "declKind": "EnumElement",
             "usr": "s:23TrustBuilderMfaLibSwift22SecretCodeChangeErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
             "mangledName": "$s23TrustBuilderMfaLibSwift22SecretCodeChangeErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.SecretCodeChangeErrors.Type) -> TrustBuilderMfaLibSwift.SecretCodeChangeErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecretCodeChangeErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.SecretCodeChangeErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift22SecretCodeChangeErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.SecretCodeChangeErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecretCodeChangeErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.SecretCodeChangeErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift22SecretCodeChangeErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift22SecretCodeChangeErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift22SecretCodeChangeErrorsO16IW_INV_PARAM_ERRyA2CmF",
             "moduleName": "TrustBuilderMfaLibSwift"
           },
           {
@@ -123194,6 +121731,13 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
         "kind": "TypeDecl",
         "name": "SecretCodeReset",
         "printedName": "SecretCodeReset",
@@ -123722,6 +122266,43 @@
           },
           {
             "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.SecretCodeResetErrors.Type) -> TrustBuilderMfaLibSwift.SecretCodeResetErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecretCodeResetErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.SecretCodeResetErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift21SecretCodeResetErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.SecretCodeResetErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecretCodeResetErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.SecretCodeResetErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift21SecretCodeResetErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift21SecretCodeResetErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift21SecretCodeResetErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
             "name": "IW_UNKNOWN_ERR",
             "printedName": "IW_UNKNOWN_ERR",
             "children": [
@@ -124196,12 +122777,9 @@
             "moduleName": "TrustBuilderMfaLibSwift",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
               "Final",
-              "HasStorage",
               "AccessControl"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -124220,7 +122798,6 @@
                 "mangledName": "$s23TrustBuilderMfaLibSwift23SecretCodeResetServicesC20DefaultConfigurationACvgZ",
                 "moduleName": "TrustBuilderMfaLibSwift",
                 "static": true,
-                "implicit": true,
                 "declAttributes": [
                   "Final"
                 ],
@@ -124248,7 +122825,6 @@
                 "mangledName": "$s23TrustBuilderMfaLibSwift23SecretCodeResetServicesC20DefaultConfigurationACvsZ",
                 "moduleName": "TrustBuilderMfaLibSwift",
                 "static": true,
-                "implicit": true,
                 "declAttributes": [
                   "Final"
                 ],
@@ -124469,6 +123045,13 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "TypeDecl",
@@ -124894,6 +123477,43 @@
             "declKind": "EnumElement",
             "usr": "s:23TrustBuilderMfaLibSwift27SecureTokenEnrollmentErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
             "mangledName": "$s23TrustBuilderMfaLibSwift27SecureTokenEnrollmentErrorsO18IW_TKN_STORAGE_ERRyA2CmF",
+            "moduleName": "TrustBuilderMfaLibSwift"
+          },
+          {
+            "kind": "Var",
+            "name": "IW_INV_PARAM_ERR",
+            "printedName": "IW_INV_PARAM_ERR",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TrustBuilderMfaLibSwift.SecureTokenEnrollmentErrors.Type) -> TrustBuilderMfaLibSwift.SecureTokenEnrollmentErrors",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureTokenEnrollmentErrors",
+                    "printedName": "TrustBuilderMfaLibSwift.SecureTokenEnrollmentErrors",
+                    "usr": "s:23TrustBuilderMfaLibSwift27SecureTokenEnrollmentErrorsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TrustBuilderMfaLibSwift.SecureTokenEnrollmentErrors.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureTokenEnrollmentErrors",
+                        "printedName": "TrustBuilderMfaLibSwift.SecureTokenEnrollmentErrors",
+                        "usr": "s:23TrustBuilderMfaLibSwift27SecureTokenEnrollmentErrorsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:23TrustBuilderMfaLibSwift27SecureTokenEnrollmentErrorsO16IW_INV_PARAM_ERRyA2CmF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift27SecureTokenEnrollmentErrorsO16IW_INV_PARAM_ERRyA2CmF",
             "moduleName": "TrustBuilderMfaLibSwift"
           },
           {
@@ -125374,12 +123994,9 @@
             "moduleName": "TrustBuilderMfaLibSwift",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
               "Final",
-              "HasStorage",
               "AccessControl"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -125398,7 +124015,6 @@
                 "mangledName": "$s23TrustBuilderMfaLibSwift29SecureTokenEnrollmentServicesC20DefaultConfigurationACvgZ",
                 "moduleName": "TrustBuilderMfaLibSwift",
                 "static": true,
-                "implicit": true,
                 "declAttributes": [
                   "Final"
                 ],
@@ -125426,7 +124042,6 @@
                 "mangledName": "$s23TrustBuilderMfaLibSwift29SecureTokenEnrollmentServicesC20DefaultConfigurationACvsZ",
                 "moduleName": "TrustBuilderMfaLibSwift",
                 "static": true,
-                "implicit": true,
                 "declAttributes": [
                   "Final"
                 ],
@@ -127106,10 +125721,47 @@
       },
       {
         "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "os.log",
         "printedName": "os.log",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -128682,26 +127334,6 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "KeypadMode",
         "printedName": "KeypadMode",
@@ -130136,22 +128768,8 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift"
-      },
-      {
-        "kind": "Import",
         "name": "os.log",
         "printedName": "os.log",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift"
-      },
-      {
-        "kind": "Import",
-        "name": "LocalAuthentication",
-        "printedName": "LocalAuthentication",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
@@ -130534,6 +129152,20 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "os.log",
+        "printedName": "os.log",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
         "kind": "TypeDecl",
         "name": "TrustBuilderMfaLib",
         "printedName": "TrustBuilderMfaLib",
@@ -130597,6 +129229,33 @@
               "AccessControl"
             ],
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "setHttpRequestTimeout",
+            "printedName": "setHttpRequestTimeout(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:23TrustBuilderMfaLibSwift0abcD0C21setHttpRequestTimeoutyySdKF",
+            "mangledName": "$s23TrustBuilderMfaLibSwift0abcD0C21setHttpRequestTimeoutyySdKF",
+            "moduleName": "TrustBuilderMfaLibSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -131104,30 +129763,17 @@
       },
       {
         "kind": "Import",
-        "name": "CommonCrypto",
-        "printedName": "CommonCrypto",
+        "name": "os.log",
+        "printedName": "os.log",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "Import",
-        "name": "SwiftyRSA",
-        "printedName": "SwiftyRSA",
+        "name": "CommonCrypto",
+        "printedName": "CommonCrypto",
         "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "JOSESwift",
-        "printedName": "JOSESwift",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ]
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "TypeDecl",
@@ -138023,266 +136669,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "LibProtocolVersion",
-        "printedName": "LibProtocolVersion",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "ONE",
-            "printedName": "ONE",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(TrustBuilderMfaLibSwift.LibProtocolVersion.Type) -> TrustBuilderMfaLibSwift.LibProtocolVersion",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "LibProtocolVersion",
-                    "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion",
-                    "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "LibProtocolVersion",
-                        "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion",
-                        "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO3ONEyA2CmF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift0D15ProtocolVersionO3ONEyA2CmF",
-            "moduleName": "TrustBuilderMfaLibSwift"
-          },
-          {
-            "kind": "Var",
-            "name": "SECOND",
-            "printedName": "SECOND",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(TrustBuilderMfaLibSwift.LibProtocolVersion.Type) -> TrustBuilderMfaLibSwift.LibProtocolVersion",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "LibProtocolVersion",
-                    "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion",
-                    "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "LibProtocolVersion",
-                        "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion",
-                        "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO6SECONDyA2CmF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift0D15ProtocolVersionO6SECONDyA2CmF",
-            "moduleName": "TrustBuilderMfaLibSwift"
-          },
-          {
-            "kind": "Var",
-            "name": "THREE",
-            "printedName": "THREE",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(TrustBuilderMfaLibSwift.LibProtocolVersion.Type) -> TrustBuilderMfaLibSwift.LibProtocolVersion",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "LibProtocolVersion",
-                    "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion",
-                    "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "LibProtocolVersion",
-                        "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion",
-                        "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO5THREEyA2CmF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift0D15ProtocolVersionO5THREEyA2CmF",
-            "moduleName": "TrustBuilderMfaLibSwift"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(rawValue:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "LibProtocolVersion",
-                    "printedName": "TrustBuilderMfaLibSwift.LibProtocolVersion",
-                    "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO8rawValueACSgSi_tcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift0D15ProtocolVersionO8rawValueACSgSi_tcfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Var",
-            "name": "rawValue",
-            "printedName": "rawValue",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO8rawValueSivp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift0D15ProtocolVersionO8rawValueSivp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO8rawValueSivg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift0D15ProtocolVersionO8rawValueSivg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          }
-        ],
-        "declKind": "Enum",
-        "usr": "s:23TrustBuilderMfaLibSwift0D15ProtocolVersionO",
-        "mangledName": "$s23TrustBuilderMfaLibSwift0D15ProtocolVersionO",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "enumRawTypeName": "Int",
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "RawRepresentable",
-            "printedName": "RawRepresentable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "RawValue",
-                "printedName": "RawValue",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:SY",
-            "mangledName": "$sSY"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "OtpFactory",
         "printedName": "OtpFactory",
         "children": [
@@ -138504,443 +136890,6 @@
         "moduleName": "TrustBuilderMfaLibSwift",
         "declAttributes": [
           "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "BioKeyIsRequiredExcption",
-        "printedName": "BioKeyIsRequiredExcption",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift24BioKeyIsRequiredExcptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift24BioKeyIsRequiredExcptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "superclassUsr": "s:23TrustBuilderMfaLibSwift18GeneratorExceptionC",
-        "hasMissingDesignatedInitializers": true,
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "TrustBuilderMfaLibSwift.GeneratorException"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Error",
-            "printedName": "Error",
-            "usr": "s:s5ErrorP",
-            "mangledName": "$ss5ErrorP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "ChallengeAliasDoesNotMatchDeviceException",
-        "printedName": "ChallengeAliasDoesNotMatchDeviceException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift41ChallengeAliasDoesNotMatchDeviceExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift41ChallengeAliasDoesNotMatchDeviceExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "ChallengeScopeIsInvalidException",
-        "printedName": "ChallengeScopeIsInvalidException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift32ChallengeScopeIsInvalidExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift32ChallengeScopeIsInvalidExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "ChallengeTntAliasDoesNotMatchDeviceExceptio",
-        "printedName": "ChallengeTntAliasDoesNotMatchDeviceExceptio",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift43ChallengeTntAliasDoesNotMatchDeviceExceptioC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift43ChallengeTntAliasDoesNotMatchDeviceExceptioC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "ChallengeUsrLoginDoesNotMatchDeviceException",
-        "printedName": "ChallengeUsrLoginDoesNotMatchDeviceException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift44ChallengeUsrLoginDoesNotMatchDeviceExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift44ChallengeUsrLoginDoesNotMatchDeviceExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "GeneratorException",
-        "printedName": "GeneratorException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift18GeneratorExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift18GeneratorExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Error",
-            "printedName": "Error",
-            "usr": "s:s5ErrorP",
-            "mangledName": "$ss5ErrorP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "InvalidJwtFormatException",
-        "printedName": "InvalidJwtFormatException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift25InvalidJwtFormatExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift25InvalidJwtFormatExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "SecretCodeDoesNotMatchFormatException",
-        "printedName": "SecretCodeDoesNotMatchFormatException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift37SecretCodeDoesNotMatchFormatExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift37SecretCodeDoesNotMatchFormatExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "SecretCodeIsRequiredException",
-        "printedName": "SecretCodeIsRequiredException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift29SecretCodeIsRequiredExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift29SecretCodeIsRequiredExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "SessionTokenIsRequiredException",
-        "printedName": "SessionTokenIsRequiredException",
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift31SessionTokenIsRequiredExceptionC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift31SessionTokenIsRequiredExceptionC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
         ]
       },
       {
@@ -139228,6 +137177,13 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "os.log",
+        "printedName": "os.log",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
+      },
+      {
         "kind": "TypeDecl",
         "name": "InternalKeyHandler",
         "printedName": "InternalKeyHandler",
@@ -139347,105 +137303,6 @@
         "moduleName": "TrustBuilderMfaLibSwift",
         "declAttributes": [
           "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "IStorage",
-        "printedName": "IStorage",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "Save",
-            "printedName": "Save(dataToStore:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift8IStorageP4Save11dataToStoreySS_tF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift8IStorageP4Save11dataToStoreySS_tF",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "genericSig": "<τ_0_0 where τ_0_0 : TrustBuilderMfaLibSwift.IStorage>",
-            "sugared_genericSig": "<Self where Self : TrustBuilderMfaLibSwift.IStorage>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "Load",
-            "printedName": "Load()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift8IStorageP4LoadSSyF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift8IStorageP4LoadSSyF",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "genericSig": "<τ_0_0 where τ_0_0 : TrustBuilderMfaLibSwift.IStorage>",
-            "sugared_genericSig": "<Self where Self : TrustBuilderMfaLibSwift.IStorage>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Protocol",
-        "usr": "s:23TrustBuilderMfaLibSwift8IStorageP",
-        "mangledName": "$s23TrustBuilderMfaLibSwift8IStorageP",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "JOSESwift",
-        "printedName": "JOSESwift",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
         ]
       },
       {
@@ -154300,555 +152157,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "FilterStatus",
-        "printedName": "FilterStatus",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "filname",
-            "printedName": "filname",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7filnameSSSgvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "fltname",
-            "printedName": "fltname",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC7fltnameSSSgvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "status",
-            "printedName": "status",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC6statusSSSgvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "err",
-            "printedName": "err",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvp",
-            "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvp",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvg",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvg",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvs",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvs",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvM",
-                "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC3errSSSgvM",
-                "moduleName": "TrustBuilderMfaLibSwift",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Function",
-            "name": "encode",
-            "printedName": "encode(to:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Encoder",
-                "printedName": "any Swift.Encoder",
-                "usr": "s:s7EncoderP"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC6encode2toys7Encoder_p_tKF",
-            "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC6encode2toys7Encoder_p_tKF",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "FilterStatus",
-                "printedName": "TrustBuilderMfaLibSwift.FilterStatus",
-                "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC4fromACs7Decoder_p_tKcfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "declAttributes": [
-              "Required"
-            ],
-            "throwing": true,
-            "init_kind": "Designated"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift12FilterStatusC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift12FilterStatusC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Encodable",
-            "printedName": "Encodable",
-            "usr": "s:SE",
-            "mangledName": "$sSE"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "PubKeyFormat",
         "printedName": "PubKeyFormat",
         "children": [
@@ -158627,103 +155935,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "BaseTokenHeader",
-        "printedName": "BaseTokenHeader",
-        "children": [
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "BaseTokenHeader",
-                "printedName": "TrustBuilderMfaLibSwift.BaseTokenHeader",
-                "usr": "s:23TrustBuilderMfaLibSwift15BaseTokenHeaderC"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift15BaseTokenHeaderCACycfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift15BaseTokenHeaderCACycfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "BaseTokenHeader",
-                "printedName": "TrustBuilderMfaLibSwift.BaseTokenHeader",
-                "usr": "s:23TrustBuilderMfaLibSwift15BaseTokenHeaderC"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:23TrustBuilderMfaLibSwift15BaseTokenHeaderC4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s23TrustBuilderMfaLibSwift15BaseTokenHeaderC4fromACs7Decoder_p_tKcfc",
-            "moduleName": "TrustBuilderMfaLibSwift",
-            "implicit": true,
-            "declAttributes": [
-              "Required"
-            ],
-            "throwing": true,
-            "init_kind": "Designated"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:23TrustBuilderMfaLibSwift15BaseTokenHeaderC",
-        "mangledName": "$s23TrustBuilderMfaLibSwift15BaseTokenHeaderC",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "IKeyHandler",
         "printedName": "IKeyHandler",
         "children": [
@@ -158808,18 +156019,15 @@
       },
       {
         "kind": "Import",
-        "name": "JOSESwift",
-        "printedName": "JOSESwift",
+        "name": "os.log",
+        "printedName": "os.log",
         "declKind": "Import",
-        "moduleName": "TrustBuilderMfaLibSwift",
-        "declAttributes": [
-          "AccessControl"
-        ]
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "Import",
-        "name": "SwiftyRSA",
-        "printedName": "SwiftyRSA",
+        "name": "JOSESwift",
+        "printedName": "JOSESwift",
         "declKind": "Import",
         "moduleName": "TrustBuilderMfaLibSwift",
         "declAttributes": [
@@ -159007,6 +156215,13 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "os.log",
+        "printedName": "os.log",
+        "declKind": "Import",
+        "moduleName": "TrustBuilderMfaLibSwift"
       },
       {
         "kind": "Import",
@@ -159738,7 +156953,6 @@
           "ObjC",
           "SynthesizedProtocol",
           "NonSendable",
-          "Sendable",
           "Dynamic"
         ],
         "superclassUsr": "c:objc(cs)NSFormatter",
@@ -159833,18 +157047,18 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Client\/BasicErrors\/SecureTokenStorageError.swift",
-      "kind": "StringLiteral",
-      "offset": 193,
-      "length": 18,
-      "value": "\"Error is unknown\""
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Client\/HttpSessionProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 200,
+      "length": 2,
+      "value": "30"
     },
     {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Client\/BasicErrors\/SecureTokenStorageError.swift",
-      "kind": "StringLiteral",
-      "offset": 246,
-      "length": 32,
-      "value": "\"Unable to get this secureToken\""
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Client\/HttpSessionProvider.swift",
+      "kind": "Dictionary",
+      "offset": 296,
+      "length": 3,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/Models\/MfaActivateUserErrors.swift",
@@ -161872,35 +159086,49 @@
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/APIClient.swift",
       "kind": "Array",
-      "offset": 373,
+      "offset": 382,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/APIClient.swift",
       "kind": "StringLiteral",
-      "offset": 807,
+      "offset": 811,
       "length": 11,
       "value": "\"apiClient\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/APIClient.swift",
       "kind": "Dictionary",
-      "offset": 965,
+      "offset": 933,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/APIClient.swift",
       "kind": "Array",
-      "offset": 1003,
+      "offset": 971,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/APIClient.swift",
+      "kind": "Dictionary",
+      "offset": 1470,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/APIClient.swift",
+      "kind": "Array",
+      "offset": 1508,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientApi\/Swagger\/APIClient.swift",
       "kind": "Array",
-      "offset": 1915,
+      "offset": 2254,
       "length": 2,
       "value": "[]"
     },
@@ -162010,6 +159238,48 @@
       "value": "\"yyyy-MM-dd\""
     },
     {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/InMemorySecureTokenLock.swift",
+      "kind": "StringLiteral",
+      "offset": 242,
+      "length": 17,
+      "value": "\"SecureTokenLock\""
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/InMemorySecureTokenLock.swift",
+      "kind": "Array",
+      "offset": 386,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/InMemorySecureTokenLock.swift",
+      "kind": "Dictionary",
+      "offset": 461,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/InMemorySecureTokenLock.swift",
+      "kind": "IntegerLiteral",
+      "offset": 509,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/SdkLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 115,
+      "length": 41,
+      "value": "\"io.trustbuilder.TrustBuilderMfaLibSwift\""
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/SecureTokenSessionManager.swift",
+      "kind": "StringLiteral",
+      "offset": 215,
+      "length": 27,
+      "value": "\"SecureTokenSessionManager\""
+    },
+    {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/SecureTokenStorage.swift",
       "kind": "Dictionary",
       "offset": 222,
@@ -162029,6 +159299,41 @@
       "offset": 344,
       "length": 8,
       "value": "\"tb_tkn\""
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/SessionTokenCacheService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 245,
+      "length": 5,
+      "value": "60000"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Application\/SessionTokenCacheService.swift",
+      "kind": "Dictionary",
+      "offset": 348,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Definition\/Exceptions\/InvalidParameterError.swift",
+      "kind": "StringLiteral",
+      "offset": 221,
+      "length": 64,
+      "value": "\"Secure token challenge is not initialized: call setup() first.\""
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Definition\/Exceptions\/InvalidParameterError.swift",
+      "kind": "StringLiteral",
+      "offset": 356,
+      "length": 58,
+      "value": "\"Secure token challenge already used: call setup() again.\""
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Definition\/Exceptions\/InvalidParameterError.swift",
+      "kind": "StringLiteral",
+      "offset": 476,
+      "length": 18,
+      "value": "\"cred is too long\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Definition\/SecureTokenParameters.swift",
@@ -162214,127 +159519,92 @@
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
-      "kind": "StringLiteral",
-      "offset": 1338,
-      "length": 28,
-      "value": "\"abcdefghijklmnopqrstuvwxyz\""
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "IntegerLiteral",
-      "offset": 1373,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
-      "kind": "StringLiteral",
-      "offset": 1445,
-      "length": 28,
-      "value": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\""
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1480,
+      "offset": 1358,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "IntegerLiteral",
-      "offset": 1587,
+      "offset": 1449,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1556,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "IntegerLiteral",
-      "offset": 1607,
+      "offset": 1576,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "IntegerLiteral",
-      "offset": 1692,
+      "offset": 1661,
       "length": 1,
       "value": "1"
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
-      "kind": "StringLiteral",
-      "offset": 1764,
-      "length": 28,
-      "value": "\"abcdefghijklmnopqrstuvwxyz\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "IntegerLiteral",
-      "offset": 1799,
+      "offset": 1753,
       "length": 1,
       "value": "1"
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
-      "kind": "StringLiteral",
-      "offset": 1871,
-      "length": 28,
-      "value": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "IntegerLiteral",
-      "offset": 1906,
+      "offset": 1844,
       "length": 1,
       "value": "1"
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
-      "kind": "StringLiteral",
-      "offset": 1978,
-      "length": 34,
-      "value": "\"@[ ]^_!\"#$%&'()*+,-.\/:;{}<>=|~?\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "IntegerLiteral",
-      "offset": 2019,
+      "offset": 1936,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "StringLiteral",
-      "offset": 2111,
+      "offset": 2028,
       "length": 7,
       "value": "\"pin46\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "StringLiteral",
-      "offset": 2135,
+      "offset": 2052,
       "length": 6,
       "value": "\"pin6\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "StringLiteral",
-      "offset": 2157,
+      "offset": 2074,
       "length": 6,
       "value": "\"pin8\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "StringLiteral",
-      "offset": 2179,
+      "offset": 2096,
       "length": 18,
       "value": "\"intermediatepass\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Service\/SecretCodeVerifierService.swift",
       "kind": "StringLiteral",
-      "offset": 2225,
+      "offset": 2142,
       "length": 12,
       "value": "\"strongpass\""
     },
@@ -162388,11 +159658,88 @@
       "value": "\"ABANDONED\""
     },
     {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/UseCase\/Definition\/Service\/OTPService.swift",
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/UseCase\/Definition\/BiokeyRegistration\/BiokeyRegistrationExecute.swift",
+      "kind": "IntegerLiteral",
+      "offset": 363,
+      "length": 4,
+      "value": "4096"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/UseCase\/Definition\/DeleteLocalSecureToken\/DeleteLocalSecureTokenExecute.swift",
+      "kind": "StringLiteral",
+      "offset": 747,
+      "length": 24,
+      "value": "\"DeleteLocalSecureToken\""
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/UseCase\/Definition\/Service\/DeleteSecureTokenOnServer.swift",
+      "kind": "StringLiteral",
+      "offset": 395,
+      "length": 27,
+      "value": "\"DeleteSecureTokenOnServer\""
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/UseCase\/Definition\/Service\/PendingSecureTokenChallenge.swift",
       "kind": "BooleanLiteral",
-      "offset": 582,
+      "offset": 234,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/ArgumentCheckerUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 127,
+      "length": 3,
+      "value": "128"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/ArgumentCheckerUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 164,
+      "length": 2,
+      "value": "64"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/ArgumentCheckerUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 203,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/ArgumentCheckerUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 250,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/ArgumentCheckerUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 295,
+      "length": 4,
+      "value": "2048"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/ArgumentCheckerUtils.swift",
+      "kind": "BooleanLiteral",
+      "offset": 397,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/CredentialUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 131,
+      "length": 3,
+      "value": "128"
+    },
+    {
+      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/CredentialUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 164,
+      "length": 4,
+      "value": "4096"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/Utils\/TBServerInstances.swift",
@@ -162404,79 +159751,58 @@
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/TrustBuilderMfaLib.swift",
       "kind": "StringLiteral",
-      "offset": 322,
+      "offset": 477,
       "length": 10,
       "value": "\"tknAlias\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/TrustBuilderMfaLib.swift",
       "kind": "StringLiteral",
-      "offset": 372,
+      "offset": 527,
       "length": 7,
       "value": "\"param\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/TrustBuilderMfaLib.swift",
       "kind": "StringLiteral",
-      "offset": 418,
+      "offset": 573,
       "length": 6,
       "value": "\"code\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/TrustBuilderMfaLib.swift",
       "kind": "StringLiteral",
-      "offset": 468,
+      "offset": 623,
       "length": 10,
       "value": "\"cnxAlias\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/TrustBuilderMfaLib.swift",
       "kind": "StringLiteral",
-      "offset": 518,
+      "offset": 673,
       "length": 7,
       "value": "\"scope\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.ClientLib\/TrustBuilderMfaLib.swift",
       "kind": "StringLiteral",
-      "offset": 570,
+      "offset": 725,
       "length": 11,
       "value": "\"sessionId\""
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.GeneratorLib\/Crypto\/GeneratorCryptoTools.swift",
       "kind": "BooleanLiteral",
-      "offset": 1151,
+      "offset": 1343,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.GeneratorLib\/Crypto\/GeneratorCryptoTools.swift",
       "kind": "BooleanLiteral",
-      "offset": 2832,
+      "offset": 3367,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.GeneratorLib\/Domain\/LibProtocolVersion.swift",
-      "kind": "IntegerLiteral",
-      "offset": 172,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.GeneratorLib\/Domain\/LibProtocolVersion.swift",
-      "kind": "IntegerLiteral",
-      "offset": 184,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.GeneratorLib\/Domain\/LibProtocolVersion.swift",
-      "kind": "IntegerLiteral",
-      "offset": 195,
-      "length": 1,
-      "value": "3"
     },
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.GeneratorLib\/Service\/ScribblesManager.swift",
@@ -162530,7 +159856,7 @@
     {
       "filePath": "\/Users\/jimmyvisse\/Documents\/SDK\/nemo-generator-lib-swift\/TrustBuilderMfaLibSwift\/TrustBuilderMfaLibSwift\/Trustbuilder.mfa.GeneratorLib\/WebToken\/JwtVerifier.swift",
       "kind": "BooleanLiteral",
-      "offset": 1963,
+      "offset": 1986,
       "length": 5,
       "value": "false"
     },

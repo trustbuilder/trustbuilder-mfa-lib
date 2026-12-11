@@ -28,6 +28,15 @@ import TrustBuilderMfaLibSwift
 
 Refer to our [documentation](https://docs.trustbuilder.com/safe-t/mfa-sdk-mobile-ios) to find out how to use this SDK
 
+🔁 Retrying after a failed `execute()`
+--------------------------------------
+
+In `Authentication`, `InAppAuthentication`, `Sealing`, `InAppSealing`, `SecretCodeChange`, `ActivationCodeGeneration` and
+`BiokeyRegistration`, the challenge fetched by `setup()` can be used only once. Once `execute()` has generated an OTP from it,
+the challenge is used up, even if the server then rejects the OTP (for example, a wrong secret code) or the request fails.
+
+To retry, call `setup()` again, then `execute()`. Calling `execute()` again after the same `setup()` returns `IW_INV_PARAM_ERR`.
+
 📄 License
 -------
 
